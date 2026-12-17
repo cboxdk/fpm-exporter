@@ -907,7 +907,7 @@
         "pkg:golang/github.com/spf13/viper@v1.21.0?type=module",
         "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
       ],
-      "ref": "pkg:golang/github.com/cboxdk/fpm-exporter?type=module"
+      "ref": "pkg:golang/github.com/cboxdk/fpm-exporter@0.0.0?type=module"
     },
     {
       "ref": "pkg:golang/github.com/beorn7/perks@v1.0.1?type=module"
@@ -1120,7 +1120,7 @@
   ],
   "metadata": {
     "component": {
-      "bom-ref": "pkg:golang/github.com/cboxdk/fpm-exporter?type=module",
+      "bom-ref": "pkg:golang/github.com/cboxdk/fpm-exporter@0.0.0?type=module",
       "externalReferences": [
         {
           "type": "vcs",
@@ -1135,7 +1135,7 @@
         }
       ],
       "name": "github.com/cboxdk/fpm-exporter",
-      "purl": "pkg:golang/github.com/cboxdk/fpm-exporter?type=module",
+      "purl": "pkg:golang/github.com/cboxdk/fpm-exporter@0.0.0?type=module",
       "type": "application",
       "version": "0.0.0"
     },
