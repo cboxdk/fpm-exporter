@@ -807,11 +807,11 @@
       "version": "v3.0.4"
     },
     {
-      "bom-ref": "pkg:golang/golang.org/x/sys@v0.47.0?type=module",
+      "bom-ref": "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a3b5c63af6500800c1410e18ed536ad9d456411ec998e516f0ac71e19b0d816b"
+          "content": "7642991054c429a2ebd6c8e1b345a22aaa22f098f99c76d2dcd8e6c75528309b"
         }
       ],
       "licenses": [
@@ -822,17 +822,17 @@
         }
       ],
       "name": "golang.org/x/sys",
-      "purl": "pkg:golang/golang.org/x/sys@v0.47.0?type=module",
+      "purl": "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
       "scope": "required",
       "type": "library",
-      "version": "v0.47.0"
+      "version": "v0.50.0"
     },
     {
-      "bom-ref": "pkg:golang/golang.org/x/text@v0.40.0?type=module",
+      "bom-ref": "pkg:golang/golang.org/x/text@v0.44.0?type=module",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "51bd99ebfc63805d56ad8433da7b884ce11e80a16d888cbeae279127994764ab"
+          "content": "608b5da7f9903469ec9ab82971d039c90ddb9d1c427e8fd38ff881c865bd186a"
         }
       ],
       "licenses": [
@@ -843,10 +843,10 @@
         }
       ],
       "name": "golang.org/x/text",
-      "purl": "pkg:golang/golang.org/x/text@v0.40.0?type=module",
+      "purl": "pkg:golang/golang.org/x/text@v0.44.0?type=module",
       "scope": "required",
       "type": "library",
-      "version": "v0.40.0"
+      "version": "v0.44.0"
     },
     {
       "bom-ref": "pkg:golang/google.golang.org/protobuf@v1.36.12?type=module",
@@ -907,7 +907,7 @@
         "pkg:golang/github.com/spf13/viper@v1.21.0?type=module",
         "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
       ],
-      "ref": "pkg:golang/github.com/cboxdk/fpm-exporter@0.0.0?type=module"
+      "ref": "pkg:golang/github.com/cboxdk/fpm-exporter?type=module"
     },
     {
       "ref": "pkg:golang/github.com/beorn7/perks@v1.0.1?type=module"
@@ -926,7 +926,7 @@
         "pkg:golang/github.com/tklauser/go-sysconf@v0.3.12?type=module",
         "pkg:golang/github.com/tklauser/numcpus@v0.6.1?type=module",
         "pkg:golang/github.com/yusufpapurcu/wmi@v1.2.4?type=module",
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
       ],
       "ref": "pkg:golang/github.com/cboxdk/phpfpm@v1.2.1-0.20261104174553-9b5982dda7df?type=module"
     },
@@ -935,13 +935,13 @@
     },
     {
       "dependsOn": [
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
       ],
       "ref": "pkg:golang/github.com/fsnotify/fsnotify@v1.9.0?type=module"
     },
     {
       "dependsOn": [
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
       ],
       "ref": "pkg:golang/github.com/go-ole/go-ole@v1.2.6?type=module"
     },
@@ -962,7 +962,7 @@
     },
     {
       "dependsOn": [
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
       ],
       "ref": "pkg:golang/github.com/power-devops/perfstat@v0.0.0-20210106213030-5aafc221ea8c?type=module"
     },
@@ -974,8 +974,8 @@
         "pkg:golang/github.com/prometheus/client_model@v0.6.3?type=module",
         "pkg:golang/github.com/prometheus/common@v0.70.1?type=module",
         "pkg:golang/github.com/prometheus/procfs@v0.21.1?type=module",
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module",
-        "pkg:golang/golang.org/x/text@v0.40.0?type=module",
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
+        "pkg:golang/golang.org/x/text@v0.44.0?type=module",
         "pkg:golang/google.golang.org/protobuf@v1.36.12?type=module"
       ],
       "ref": "pkg:golang/github.com/prometheus/client_golang@v1.24.1?type=module"
@@ -994,8 +994,8 @@
         "pkg:golang/github.com/prometheus/client_golang@v1.24.1?type=module",
         "pkg:golang/github.com/prometheus/client_model@v0.6.3?type=module",
         "pkg:golang/github.com/prometheus/procfs@v0.21.1?type=module",
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module",
-        "pkg:golang/golang.org/x/text@v0.40.0?type=module",
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
+        "pkg:golang/golang.org/x/text@v0.44.0?type=module",
         "pkg:golang/google.golang.org/protobuf@v1.36.12?type=module",
         "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
       ],
@@ -1003,7 +1003,7 @@
     },
     {
       "dependsOn": [
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
       ],
       "ref": "pkg:golang/github.com/prometheus/procfs@v0.21.1?type=module"
     },
@@ -1011,7 +1011,7 @@
       "dependsOn": [
         "pkg:golang/github.com/sourcegraph/conc@v0.3.1-0.20240121214520-5f936abd7ae8?type=module",
         "pkg:golang/github.com/spf13/afero@v1.15.0?type=module",
-        "pkg:golang/golang.org/x/text@v0.40.0?type=module"
+        "pkg:golang/golang.org/x/text@v0.44.0?type=module"
       ],
       "ref": "pkg:golang/github.com/sagikazarmark/locafero@v0.11.0?type=module"
     },
@@ -1024,7 +1024,7 @@
         "pkg:golang/github.com/tklauser/go-sysconf@v0.3.12?type=module",
         "pkg:golang/github.com/tklauser/numcpus@v0.6.1?type=module",
         "pkg:golang/github.com/yusufpapurcu/wmi@v1.2.4?type=module",
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module",
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
         "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
       ],
       "ref": "pkg:golang/github.com/shirou/gopsutil/v3@v3.24.5?type=module"
@@ -1040,7 +1040,7 @@
     },
     {
       "dependsOn": [
-        "pkg:golang/golang.org/x/text@v0.40.0?type=module"
+        "pkg:golang/golang.org/x/text@v0.44.0?type=module"
       ],
       "ref": "pkg:golang/github.com/spf13/afero@v1.15.0?type=module"
     },
@@ -1070,15 +1070,15 @@
         "pkg:golang/github.com/spf13/pflag@v1.0.10?type=module",
         "pkg:golang/github.com/subosito/gotenv@v1.6.0?type=module",
         "pkg:golang/go.yaml.in/yaml/v3@v3.0.4?type=module",
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module",
-        "pkg:golang/golang.org/x/text@v0.40.0?type=module",
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
+        "pkg:golang/golang.org/x/text@v0.44.0?type=module",
         "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
       ],
       "ref": "pkg:golang/github.com/spf13/viper@v1.21.0?type=module"
     },
     {
       "dependsOn": [
-        "pkg:golang/golang.org/x/text@v0.40.0?type=module",
+        "pkg:golang/golang.org/x/text@v0.44.0?type=module",
         "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
       ],
       "ref": "pkg:golang/github.com/subosito/gotenv@v1.6.0?type=module"
@@ -1086,13 +1086,13 @@
     {
       "dependsOn": [
         "pkg:golang/github.com/tklauser/numcpus@v0.6.1?type=module",
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
       ],
       "ref": "pkg:golang/github.com/tklauser/go-sysconf@v0.3.12?type=module"
     },
     {
       "dependsOn": [
-        "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+        "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
       ],
       "ref": "pkg:golang/github.com/tklauser/numcpus@v0.6.1?type=module"
     },
@@ -1106,10 +1106,10 @@
       "ref": "pkg:golang/go.yaml.in/yaml/v3@v3.0.4?type=module"
     },
     {
-      "ref": "pkg:golang/golang.org/x/sys@v0.47.0?type=module"
+      "ref": "pkg:golang/golang.org/x/sys@v0.50.0?type=module"
     },
     {
-      "ref": "pkg:golang/golang.org/x/text@v0.40.0?type=module"
+      "ref": "pkg:golang/golang.org/x/text@v0.44.0?type=module"
     },
     {
       "ref": "pkg:golang/google.golang.org/protobuf@v1.36.12?type=module"
@@ -1120,7 +1120,7 @@
   ],
   "metadata": {
     "component": {
-      "bom-ref": "pkg:golang/github.com/cboxdk/fpm-exporter@0.0.0?type=module",
+      "bom-ref": "pkg:golang/github.com/cboxdk/fpm-exporter?type=module",
       "externalReferences": [
         {
           "type": "vcs",
@@ -1135,7 +1135,7 @@
         }
       ],
       "name": "github.com/cboxdk/fpm-exporter",
-      "purl": "pkg:golang/github.com/cboxdk/fpm-exporter@0.0.0?type=module",
+      "purl": "pkg:golang/github.com/cboxdk/fpm-exporter?type=module",
       "type": "application",
       "version": "0.0.0"
     },

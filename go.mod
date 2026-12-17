@@ -7,7 +7,7 @@ go 1.26.0
 // downstream image CVE gates reject. Without this, a local build on an older
 // toolchain silently produces a binary carrying them; the CI pin alone cannot
 // prevent that. Keep in step with GO_VERSION in .github/workflows/.
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/cboxdk/phpfpm v1.2.1-0.20261104174553-9b5982dda7df
@@ -45,7 +45,7 @@ require (
 	github.com/tklauser/numcpus v0.6.1 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.40.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
