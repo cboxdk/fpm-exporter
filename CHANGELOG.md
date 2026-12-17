@@ -8,6 +8,7 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Security
 
+- Built with Go 1.26.12 (CVE-2026-97044, CVE-2026-97047 in the standard library).
 - `/json` no longer publishes the full PHP-FPM pool configuration. `php-fpm -tt`
   reports the effective configuration, which idiomatically carries
   `env[DB_PASSWORD]`, `env[APP_KEY]` and `php_admin_value[...]`; the whole map
